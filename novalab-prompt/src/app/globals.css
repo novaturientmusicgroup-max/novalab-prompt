@@ -1,0 +1,8 @@
+*, *::before, *::after { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+input[type='range'] { cursor: pointer; }
+button { font-family: inherit; }
+pre { font-family: 'Courier New', monospace; }
+::-webkit-scrollbar { width: 4px; height: 4px; }
+::-webkit-scrollbar-track { background: #151209; }
+::-webkit-scrollbar-thumb { background: #3a2e1a; border-radius: 2px; }
